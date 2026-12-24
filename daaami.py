@@ -122,24 +122,3 @@
 
 # print(f"Кубдун көлөмү: {round(hajim, 2)}")
 # print(f"Толук бетинин аянты: {round(bet_ayanty, 2)}")
-
-
-# import random
-
-# cards = ["Туз", "Король", "Дама", "Валет", "10", "9"]
-
-# random.shuffle(cards)   # тизмени ордунда аралаштырат
-
-# print("Эң үстүндөгү 3 карта:", cards[:3])
-
-
-# import math
-
-# P = float(input("Салынган сумма (P): "))
-# r = float(input("Жылдык пайыздык чен (r %): "))
-# t = float(input("Мөөнөтү (t жыл): "))
-
-# A = P * math.pow(1 + r / 100, t)
-
-# print(f"Жыйынтык сумма: {round(A, 2)} сом")
-# print(f"Пайда: {round(A - P, 2)} сом")
