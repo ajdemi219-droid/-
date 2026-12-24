@@ -113,12 +113,4 @@
 # print(f"Айлананын аянты: {S:.2f}")
 
 
-# import math
-
-# a = float(input("Кубдун кыры (a): "))
-
-# hajim = math.pow(a, 3)          # V = a³
-# bet_ayanty = 6 * math.pow(a, 2)  # S = 6a²
-
-# print(f"Кубдун көлөмү: {round(hajim, 2)}")
-# print(f"Толук бетинин аянты: {round(bet_ayanty, 2)}")
+print (1,2,3,4,5,6,7,8)
